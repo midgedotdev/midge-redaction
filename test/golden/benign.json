@@ -1,0 +1,125 @@
+[
+  {
+    "where": "text",
+    "input": "id 550e8400-e29b-41d4-a716-446655440000"
+  },
+  {
+    "where": "text",
+    "input": "sha256 9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+  },
+  {
+    "where": "text",
+    "input": "ts 1731234567890"
+  },
+  {
+    "where": "text",
+    "input": "Request failed with status 500"
+  },
+  {
+    "where": "text",
+    "input": "GET /api/users/42 200 (12ms)"
+  },
+  {
+    "where": "text",
+    "input": "at 2026-11-10T10:00:00.000Z"
+  },
+  {
+    "where": "text",
+    "input": "order ORD-2026-000123 created"
+  },
+  {
+    "where": "text",
+    "input": "app v1.2.3 build 4471"
+  },
+  {
+    "where": "text",
+    "input": "Loading chunk 742 failed."
+  },
+  {
+    "where": "text",
+    "input": "color #ff00aa"
+  },
+  {
+    "where": "url",
+    "input": "https://shop.example.com/products?page=2&sort=price&state=open"
+  },
+  {
+    "where": "url",
+    "input": "https://x.com/search?q=bug+report"
+  },
+  {
+    "where": "url",
+    "input": "https://x.com/a?utm_source=chatgpt.com"
+  },
+  {
+    "where": "url",
+    "input": "/api/v1/items/550e8400-e29b-41d4-a716-446655440000"
+  },
+  {
+    "where": "header",
+    "headerName": "Content-Type",
+    "input": "application/json"
+  },
+  {
+    "where": "header",
+    "headerName": "x-request-id",
+    "input": "req_8f14e45f"
+  },
+  {
+    "where": "header",
+    "headerName": "Accept-Encoding",
+    "input": "gzip, deflate, br"
+  },
+  {
+    "where": "header",
+    "headerName": "Cache-Control",
+    "input": "no-cache"
+  },
+  {
+    "where": "header",
+    "headerName": "User-Agent",
+    "input": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.7977.76 Safari/537.36"
+  },
+  {
+    "where": "header",
+    "headerName": "Keep-Alive",
+    "input": "timeout=5"
+  },
+  {
+    "where": "body",
+    "input": "{\"company\":\"Acme\",\"ping\":\"pong\",\"spinner\":true}",
+    "contentType": "application/json"
+  },
+  {
+    "where": "body",
+    "input": "q=hello&page=2",
+    "contentType": "application/x-www-form-urlencoded"
+  },
+  {
+    "where": "body",
+    "input": "{ \"id\": 12345678901234567890, \"name\": \"x\" }",
+    "contentType": "application/json"
+  },
+  {
+    "where": "text",
+    "input": "sort=price&page=2&limit=50"
+  },
+  {
+    "where": "header",
+    "headerName": "Referer",
+    "input": "https://shop.example.com/products?page=2"
+  },
+  {
+    "where": "text",
+    "input": "ts 1731234567898 (Luhn-valid)"
+  },
+  {
+    "where": "text",
+    "input": "message id 1284321048976543215"
+  },
+  {
+    "where": "body",
+    "contentType": "application/json",
+    "input": "{\"createdAt\":1731234567898}"
+  }
+]

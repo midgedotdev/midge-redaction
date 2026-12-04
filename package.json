@@ -1,0 +1,45 @@
+{
+  "name": "midge-redaction",
+  "version": "0.1.0",
+  "description": "Redact secrets and personal data from logs, headers, URLs, request bodies and HAR files, in the browser or Node. Zero dependencies.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.0"
+  },
+  "keywords": [
+    "redaction",
+    "redact",
+    "har",
+    "sanitize",
+    "pii",
+    "secrets",
+    "privacy",
+    "logs",
+    "network",
+    "bug-report"
+  ],
+  "homepage": "https://midge.dev/features/redaction",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/midgedotdev/midge-redaction.git"
+  },
+  "bugs": "https://github.com/midgedotdev/midge-redaction/issues",
+  "license": "MIT",
+  "author": "Midge (https://midge.dev)"
+}
